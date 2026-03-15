@@ -10,6 +10,11 @@ Unlike traditional storytelling tools that only process text, The Pitch Visualiz
 
 ---
 
+# Live Demo
+
+#### You can check out the deployed project [here](https://the-pitch-visualiser-kpfi.onrender.com/).
+---
+
 # 🚀 Features
 
 * 🧠 **Narrative segmentation using NLP**
